@@ -191,7 +191,7 @@ pub async fn open_dialog<R: Runtime>(app: AppHandle<R>, window: WebviewWindow<R>
     };
     app.state::<Shell>().grants.grant(&path);
     let bytes = read_any(&app, &path)?;
-    app.state::<Shell>().log.info(&format!("ouverture : {path}"));
+    app.state::<Shell>().log.info(&format!("ouverture : fichier .{}", ext_de(&path))); // jamais le chemin : donnee perso
     Ok(file_response(&display_name(&path), Some(&path), &bytes))
 }
 
@@ -245,7 +245,7 @@ pub async fn save_file<R: Runtime>(app: AppHandle<R>, window: WebviewWindow<R>, 
         }
     };
     write_any(&app, &target, bytes)?;
-    shell.log.info(&format!("enregistrement : {target} ({} octets)", bytes.len()));
+    shell.log.info(&format!("enregistrement : fichier .{} ({} octets)", ext_de(&target), bytes.len()));
     Ok(Some(SavedFile { name: display_name(&target), path: target }))
 }
 
@@ -456,4 +456,9 @@ mod tests {
             "budget.xlsx"
         );
     }
+}
+
+/// Extension seule, pour les journaux (le chemin révèle noms et dossiers de l'utilisateur).
+fn ext_de(p: impl AsRef<std::path::Path>) -> String {
+    p.as_ref().extension().and_then(|e| e.to_str()).unwrap_or("?").to_lowercase()
 }
