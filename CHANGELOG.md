@@ -2,6 +2,12 @@
 
 Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/). Les numéros suivent `X.Y.Z` ; le tag Git `vX.Y.Z` doit être identique à la version de `package.json`, `apps/desktop/package.json`, `tauri.conf.json` et `Cargo.toml` (vérifié par la release).
 
+## [0.5.17] - 2026-12-22
+
+### Sécurité
+- Journaux : à l'ouverture ou l'enregistrement d'un document, seule l'extension du fichier est notée (plus le chemin complet, qui contient le nom d'utilisateur et le nom du document).
+- Dépendances corrigées : serde_json, url, cookie et webpki-root-certs passent aux versions qui ferment les failles publiées.
+
 ## [0.5.16] - 2026-11-16
 
 ### Corrigé
