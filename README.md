@@ -131,6 +131,6 @@ Ce qui reste à faire, par application, et ce qui manque face à Microsoft 365 :
 
 ## Licence et tiers
 
-ForgeOffice est sous **PolyForm Noncommercial 1.0.0** (fichier [`LICENSE`](LICENSE)), comme WinNote : code source ouvert et modifiable, usage libre et gratuit, pas de revente ni d'usage commercial. Ce n'est pas une licence « open source » au sens strict de l'OSI.
+© 2026 Heiphaistos. Tous droits réservés : copie, modification et redistribution interdites sans accord écrit. Voir [LICENSE](LICENSE).
 
 Aucune dépendance sous GPL n'est liée au programme (la lecture EPUB a été réécrite pour retirer la crate `epub`). Les composants tiers (npm et Rust) et leurs licences sont listés dans [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md), généré par `node scripts/third-party-notices.mjs` ; il ne reste que du MPL-2.0 (copyleft faible, sans obligation tant que ces composants ne sont pas modifiés). Polices embarquées : Carlito, Liberation et Selawik (SIL OFL 1.1). Icônes : Fluent UI System Icons (MIT, Microsoft).

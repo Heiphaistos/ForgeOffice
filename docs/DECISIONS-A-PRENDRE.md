@@ -2,7 +2,7 @@
 
 Hormis le point 2 (polices, décidé le 2026-11-04), rien de ce qui suit n'a été décidé ni exécuté : aucune publication, aucun dépôt distant créé, aucun certificat acheté. Chaque point donne l'état, les options et une recommandation. Les cases à cocher servent de suivi.
 
-## 1. Licence (décidée le 2026-11-04 : PolyForm Noncommercial 1.0.0)
+## 1. Licence (décidée le 2026-12-30 : tous droits réservés, remplace PolyForm Noncommercial du 2026-11-04)
 
 > **Mise à jour.** La crate GPL `epub` a été retirée (lecteur EPUB réécrit avec `zip` + `quick-xml`, `cargo tree -i epub` ne trouve plus rien), puis la licence recommandée a été posée : `LICENSE` = PolyForm Noncommercial 1.0.0, la même que WinNote. Il ne reste que des dépendances MPL-2.0 (copyleft faible, sans obligation tant qu'on ne les modifie pas). Pour en changer : remplacer `LICENSE` et les champs `license` (package.json, Cargo.toml des crates et de la coquille). Le texte d'analyse ci-dessous est conservé pour mémoire.
 
